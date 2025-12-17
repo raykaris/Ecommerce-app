@@ -1,0 +1,25 @@
+{
+  "name": "expo-ecommerce-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "npm install --prefix BACKEND && npm install --prefix ADMIN && npm run build --prefix ADMIN",
+    "start": "npm run start --prefix BACKEND"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raykaris/Ecommerce-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/raykaris/Ecommerce-app/issues"
+  },
+  "homepage": "https://github.com/raykaris/Ecommerce-app#readme"
+}
